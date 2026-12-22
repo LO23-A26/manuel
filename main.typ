@@ -26,6 +26,7 @@
 
 #include "chapters/01_introduction.typ"
 #include "chapters/02_organisation.typ"
+#include "chapters/03_utilisation.typ"
 // #include "chapters/06_autonotation.typ" // fiches rendues séparément
 
 //#bibliography("bibliography.bib")
