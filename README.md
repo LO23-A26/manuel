@@ -46,7 +46,7 @@ Une image
 #figure(
   image("../assets/image.png", width: 80%),
   caption: [Ce qu'est cette image],
-) <tag> // pour citer l'image dans le texte -->
+) <tag> // pour citer l'image dans le texte 
 
 Voir l'image @tag
 ```
