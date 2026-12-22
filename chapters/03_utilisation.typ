@@ -41,17 +41,24 @@ Une fois téléchargée, la vidéo peut être visionnée. Pour cela, cliquez sur
 
 Pour lancer la vidéo, appuyez sur la touche "espace", "K", ou cliquez sur le bouton "Lecture" en dessous de la vidéo. Diverses options de lecture s'offrent a vous sous la forme de bouton ou de raccourcis décrits au bas de la page de visionnage. 
 
-== Interactions et profil
+== Notes et commentaires
 
 === Commenter une vidéo
 
+Pour commenter une vidéo, cliquez dessus dans la page principale de l'application, dans l'onglet "Accueil". Sur la page de la vidéo, dans l'encart a droite de l'écran, vous pouvez remplir la zone de texte appellée "Ajouter mon commentaire". Pour l'envoyer, cliquez sur le bouton "Publier" à droite de cette zone de texte. 
+
 === Noter une vidéo
 
-=== Sauvegarder son profil
+Pour noter une vidéo, c'est dans la même zone que les commentaires. Vous pouvez cliquer sur les étoiles pour donner une note d'une à cinq étoiles, puis cliquer sur le bouton "Noter" pour publier votre note. 
 
+== Gestion du profil
+Pour gérer votre profil, vous devez vous rendre sur la page de profil de l'application. Celle-ci est accessible en cliquant sur votre photo de profil, en haut a droite de l'application.
+=== Modifier son profil
+Pour modifier votre profil, vous pouvez simplement modifier n'importe quel champs que vous souhaitez modifier, puis cliquer sur le bouton "Enregistrer les modifications". Pour ne pas modifier le mot de passe, laissez le champ vide. 
+
+=== Exporter son profil
+Si vous souhaitez changer d'appareil ou faire une sauvegarde de vos données, vous pouvez utiliser la fonction d'export de profil. Pour exporter votre profil, cliquez sur le bouton "Exporter le profil" en haut à droite de la page de profil de l'application. 
+
+Vous pourrez choisir un dossier dans lequel sera exporté le profil au format zip. 
 === Importer son profil
-
-```bash
-une commande
-```
-
+Pour restaurer un profil que vous auriez exporté, rendez-vous sur la page de connexion de l'application. En bas à droite de la page, cliquez sur le lien "Importer un profil". Vous serez amené à sélectionner un fichier sur votre ordinateur, sélectionnez le fichier zip généré par l'application au moment de l'export pour réimporter le profil, contenant les vidéos partagées, les commentaires et les notes de celles-ci.
