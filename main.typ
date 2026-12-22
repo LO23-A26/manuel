@@ -3,7 +3,7 @@
 #show: project.with(
     title: "Manuel d'utilisation de l'application UTube",
     subtitle: "LO23 - Gestion de projet informatique",
-    authors: (
+    authors: ("Eliott Thomann", "Elias Lorgnier", "Eloïse Bonnet", "Lucas Dompnier"
     ),
     // jury: ( "Pr. John Smith", "Pr. Jane Doe" ),
     semester: "A26",

@@ -3,12 +3,27 @@
 == Connexion et déconnexion
 Les comptes sont stockés en local sur la machine. Il faut créer un compte pour pouvoir s'y connecter. UTube étant une application partiellement centralisée, il faut également renseigner l'adresse du serveur pour s'y connecter.
 
+#figure(
+  image("../assets/connexion.png", width: 80%),
+  caption: [
+    Capture d'écran de la connexion
+  ],
+)
+
 === Créer un compte
 Avant de pouvoir se connecter en local sur votre machine, vous devez créer un compte. Pour cela, en bas à gauche de la page de connexion, cliquez sur : "Créer un profil". 
 
 Vous pouvez ici définir votre pseudo, mot de passe et avatar. Vous pouvez par ailleurs ajouter, de manière optionnelle votre nom, prénom et date de naissance. 
 
 Vous pouvez cliquer sur "Créer le profil" pour valider la création. Vous serez ensuite redirigé sur la page de connexion. 
+
+
+#figure(
+  image("../assets/création_profil.png", width: 80%),
+  caption: [
+    Capture d'écran de la création de compte
+  ],
+)
 
 === Se connecter
 Pour vous connecter, munissez-vous des identifiants que vous avez créés. Vous devez remplir votre pseudo, mot de passe, ainsi que l'adresse et le port du serveur auquel vous souhaitez vous connecter. 
