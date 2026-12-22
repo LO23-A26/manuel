@@ -1,10 +1,10 @@
 # Manuel d'utilisation
 
-[![Manuel PDF](https://img.shields.io/badge/Lien-PDF-red?logo=adobeacrobatreader&logoColor=white)](https://lo23-a26.github.io/plan-management/manuel.pdf)
+[![Manuel PDF](https://img.shields.io/badge/Lien-PDF-red?logo=adobeacrobatreader&logoColor=white)](https://lo23-a26.github.io/manuel/manuel.pdf)
 
 Manuel d'utilisation de l'application *UTube*, rédigé avec [Typst](https://typst.app).
 
-**Version en ligne : [manuel.pdf](https://lo23-a26.github.io/plan-management/manuel.pdf)**
+**Version en ligne : [manuel.pdf](https://lo23-a26.github.io/manuel/manuel.pdf)**
 
 Le PDF est recompilé et publié automatiquement sur GitHub Pages à chaque push sur `main`.
 
