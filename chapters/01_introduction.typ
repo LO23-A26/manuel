@@ -13,19 +13,18 @@ Ce document vise à guider l'utilisateur·rice à prendre en main l'application 
 === Fonctionnalités couvertes
 
 Le guide comprend :
-- la création et la modification d’un profil utilisateur·rice
-- la connexion et la découverte des autres utilisateur·rices connecté·es
-- l’affichage des vidéos disponibles 
-- le partage d’une vidéo 
-- la recherche et le filtrage des vidéos
-- le téléchargement d’une vidéo 
-- la lecture d’une vidéo disponible localement
-- la consultation des informations détaillées d’une vidéo
-- la notation et le commentaire des vidéos
-- la consultation du profil d’un·e utilisateur·rice connecté·e
-- l’import et l’export d’un profil
+  - la création et la modification d’un profil utilisateur·rice
+  - la connexion et la découverte des autres utilisateur·rices connecté·es
+  - l’affichage des vidéos disponibles 
+  - le partage d’une vidéo 
+  - la recherche et le filtrage des vidéos
+  - le téléchargement d’une vidéo 
+  - la lecture d’une vidéo disponible localement
+  - la consultation des informations détaillées d’une vidéo
+  - la notation et le commentaire des vidéos
+  - la consultation du profil d’un·e utilisateur·rice connecté·e
+  - l’import et l’export d’un profil
 
-=== Sommaire
 
 
 
